@@ -1,0 +1,10 @@
+[package]
+name = "rux"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-2.0-only"
+authors = ["Mohamed Harrus <mhdtecno009@hotmail.com>"]
+
+[dependencies]
+evdev = "0.13"
+serde_json = "1.0.157"
